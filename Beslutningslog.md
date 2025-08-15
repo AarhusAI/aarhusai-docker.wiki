@@ -6,4 +6,4 @@
 | 03-06-2025 | Vi laver en fork, og patcher vores ændringer ind på core | PO + styregruppe | |
 | 15-08-2025 | Logo er tilføjet til menu til venstre, godkendt pr. mail af core-teamet i et år | Udviklingsteam og PO | |
 | 15-08-2025 | Bannere med information er, tilføjet til chatsiden, så de er synlige hele tiden for at muliggøre at nogle informationer er tilgængelige hele tiden. | Udviklingsteam og PO | Patch |
-| 15-08-2025 | /was redirekter til en url angivet i miljøvariable (skal henvise til en tilgængelighedserklæring på digitaliseringsstyrelsens hjemmeside) | Udviklingsteam og PO | Patch |
+| 15-08-2025 | `/was` redirekter til en url angivet i miljøvariable (skal henvise til en tilgængelighedserklæring på digitaliseringsstyrelsens hjemmeside) | Udviklingsteam og PO | Patch |

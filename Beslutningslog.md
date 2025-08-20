@@ -4,8 +4,12 @@
 | 24-04-2025 | Vi udvider roller og rettigheder så de understøtter de behov vi har i kommunen. Dvs. at vi tilføjer en slutbruger og en local-admin rolle | Udviklerteam + PO | For at gøre dette er vi nødt til at lave vores egen fork af systemet, vi forsøger at levere vores ændringer tilbage til Open WebUI, hvis de vil have dem | |
 | 12-05-2025 | Vi anvender "kimai" modellen til dataafgræsning hvor vi tager udgangspunkt i brugerens organisatoriske indplacering for at føje dem til grupper i open webui|teknisk PL | Nødvending beslutning for at forsætte arbejdet på projektet | 
 | 03-06-2025 | Vi laver en fork, og patcher vores ændringer ind på core | PO + styregruppe | |
+| 18-06-2025 | Permission til at fjerne muligheden for at tage et skærmbillede | | Patch, GDPR hensyn |
+| 07-07-2025 | Rollenavne fra OIDC skal synliggøres i UI | Udviklingsteam | Patch |
+| 07-07-2025 | RBrugere skal automatisk tildeles rolle og grupper svarende til deres funktion i platformen og deres organisatoriske indplacering i Aarhus Kommune. | - | Patch |
 | 15-07-2025 | Hvis det er muligt skal patches wrappes i en kommentar der angiver at det er en patch of hvad det er, e.g. [WAS patch](https://github.com/itk-dev/open-webui/blob/b77f625d58df45d07f1d90b368abb4cbf326f7d8/src/routes/was/%2Bpage.svelte#L1) | Udviklingsteam | |
 | 15-08-2025 | Logo er tilføjet til menu til venstre, godkendt pr. mail af core-teamet i et år | Udviklingsteam og PO | Patch |
 | 15-08-2025 | `/was` redirekter til en url angivet i miljøvariable (skal henvise til en tilgængelighedserklæring på digitaliseringsstyrelsens hjemmeside) | Udviklingsteam og PO | Patch |
 | 15-07-2025 | Bannere med information er, tilføjet til chatsiden, så de er synlige hele tiden for at muliggøre at nogle informationer er tilgængelige hele tiden. | Udviklingsteam og PO | Patch |
-|24-8-2025 | Alle slutbrugere skal anmode om godkendelse i systemregisteret og herefter godkendes automatisk | Styregruppe | Det kan give performanceudfordringer hvis mange medarbejdere logger på på en gang |
+| 19-08-2025 | Alle slutbrugere skal anmode om godkendelse i systemregisteret og herefter godkendes automatisk | Styregruppe | Det kan give performanceudfordringer hvis mange medarbejdere logger på på en gang |
+| 20-08-2025 | I UIen skal der informeres om system-register-anmoding når brugere logger ind | Udviklingsteam og PO | Patch |

@@ -6,17 +6,7 @@
 | 03-06-2025 | Vi laver en fork, og patcher vores ændringer ind på core | PO + styregruppe | |
 | 18-06-2025 | Permission til at fjerne muligheden for at tage et skærmbillede | | Patch, GDPR hensyn |
 | 07-07-2025 | Rollenavne fra OIDC skal synliggøres i UI | Udviklingsteam | Patch |
-| 07-07-2025 | Forretningskrav: 
-Brugere skal automatisk tildeles rolle og grupper svarende til deres funktion i platformen og deres organisatoriske indplacering i Aarhus Kommune.
- 
-Muligheder:
-Open WebUI understøtter kun "user" og "admin" roller. Der kan ikke tilføjes flere roller. 
-Der kan oprettes et vilkårligt antal grupper. Rettigheder kan sættes individuelt for de grupper. Ligesom deling styres af grupper.
-Grupper og roller kan styres gennem claims i SSO. Det er delvist konfigurererbart, men ikke tilstrækkeligt til at det kan matche de organisatoriske data vi modtager ved login.
-Beslutning:
-Der laves et patch der laver mapping mellem de organisatoriske data som de udstilles i claims, og et det default format Open WebUI forstår.
-Automatisk gruppe og rolle mapping aktiveres i Open WebUI
-Der laves en særlig "builder" gruppe som bruger med den rolle sættes i  | - | Patch |
+| 07-07-2025 | *Forretningskrav*: Brugere skal automatisk tildeles rolle og grupper svarende til deres funktion i platformen og deres organisatoriske indplacering i Aarhus Kommune. *Muligheder*: Open WebUI understøtter kun "user" og "admin" roller. Der kan ikke tilføjes flere roller. Der kan oprettes et vilkårligt antal grupper. Rettigheder kan sættes individuelt for de grupper. Ligesom deling styres af grupper. Grupper og roller kan styres gennem claims i SSO. Det er delvist konfigurererbart, men ikke tilstrækkeligt til at det kan matche de organisatoriske data vi modtager ved login. *Beslutning*: Der laves et patch der laver mapping mellem de organisatoriske data som de udstilles i claims, og et det default format Open WebUI forstår. Automatisk gruppe og rolle mapping aktiveres i Open WebUI Der laves en særlig "builder" gruppe som bruger med den rolle sættes i  | - | Patch |
 | 15-07-2025 | Hvis det er muligt skal patches wrappes i en kommentar der angiver at det er en patch of hvad det er, e.g. [WAS patch](https://github.com/itk-dev/open-webui/blob/b77f625d58df45d07f1d90b368abb4cbf326f7d8/src/routes/was/%2Bpage.svelte#L1) | Udviklingsteam | |
 | 15-08-2025 | Logo er tilføjet til menu til venstre, godkendt pr. mail af core-teamet i et år | Udviklingsteam og PO | Patch |
 | 15-08-2025 | `/was` redirekter til en url angivet i miljøvariable (skal henvise til en tilgængelighedserklæring på digitaliseringsstyrelsens hjemmeside) | Udviklingsteam og PO | Patch |

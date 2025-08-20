@@ -8,3 +8,4 @@
 | 15-08-2025 | Logo er tilføjet til menu til venstre, godkendt pr. mail af core-teamet i et år | Udviklingsteam og PO | Patch |
 | 15-08-2025 | `/was` redirekter til en url angivet i miljøvariable (skal henvise til en tilgængelighedserklæring på digitaliseringsstyrelsens hjemmeside) | Udviklingsteam og PO | Patch |
 | 15-07-2025 | Bannere med information er, tilføjet til chatsiden, så de er synlige hele tiden for at muliggøre at nogle informationer er tilgængelige hele tiden. | Udviklingsteam og PO | Patch |
+|24-8-2025 | Alle slutbrugere skal anmode om godkendelse i systemregisteret og herefter godkendes automatisk | Styregruppe | Det kan give performanceudfordringer hvis mange medarbejdere logger på på en gang |

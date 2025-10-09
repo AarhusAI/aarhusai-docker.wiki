@@ -13,3 +13,5 @@
 | 15-07-2025 | Bannere med information er, tilføjet til chatsiden, så de er synlige hele tiden for at muliggøre at nogle informationer er tilgængelige hele tiden. | Udviklingsteam og PO | Patch |
 | 19-08-2025 | Alle slutbrugere skal anmode om godkendelse i systemregisteret og herefter godkendes automatisk | Styregruppe | Det kan give performanceudfordringer hvis mange medarbejdere logger på på en gang |
 | 20-08-2025 | I UIen skal der informeres om system-register-anmoding når brugere logger ind | Udviklingsteam og PO | Patch |
+| 30-9-2025 | Anmodninger om builder roller skal sendes til respektive digitaliseringschefer | DSG - styregruppe ||
+| 6-10-2025 | Ny patch til kildeangivelse på viden | PO | Patch der ikke kræver meget vedligehold |

@@ -16,4 +16,4 @@
 | 27-08-2025 | Det tager ekstrem lang til med filupload, vi anvender derfor en VLLM til at behandle filen hurtigere |Brugere, PO og udviklerteam|VLLM server|
 | 30-9-2025 | Anmodninger om builder roller skal sendes til respektive digitaliseringschefer | DSG - styregruppe ||
 | 6-10-2025 | Ny patch til kildeangivelse på viden | PO | Patch der ikke kræver meget vedligehold |
-
+| 31-10-2025 | Ny søgning nødvendig. Da vores anvendere oplevede at søgemanskinen primært søgte efter indhold på engelsk og ikke fandt de ønskede resultater. Vi har indsat en søge-server der søger bredt, og som vi selv kan lave skabelonder til | PO og udviklerteam ||
